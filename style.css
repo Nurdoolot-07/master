@@ -1,0 +1,237 @@
+/*
+  style.css — общие стили сайта «Мастер».
+  ТЗ — в index.html (шаги 1, 4, 6). Договоритесь,
+  кто какие правила пишет, чтобы не было конфликтов.
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Шапка сайта */
+
+.header {
+    background-color: #1d3557;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.header__logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.header__nav {
+    display: flex;
+    gap: 25px;
+}
+
+.header__link {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.header__link:hover {
+    color: #a8dadc;
+}
+
+/* Основная часть */
+
+.main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+/* Главная страница */
+
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero__title {
+    font-size: 38px;
+    color: #1d3557;
+    margin-bottom: 20px;
+}
+
+.hero__text {
+    font-size: 18px;
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+/* Общая кнопка */
+
+.button {
+    display: inline-block;
+    background-color: #1d3557;
+    color: white;
+    padding: 13px 28px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #0f2540;
+}
+
+/* Страница услуг */
+
+.services__title {
+    text-align: center;
+    font-size: 32px;
+    color: #1d3557;
+    margin-bottom: 35px;
+}
+
+.services__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+.service {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.service__icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.service__title {
+    color: #1d3557;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.service__text {
+    color: #666666;
+}
+
+/* Страница контактов */
+
+.contacts {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contacts__title {
+    text-align: center;
+    color: #1d3557;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contacts__text {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.contact-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form__group {
+    margin-bottom: 20px;
+}
+
+.contact-form__label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.contact-form__input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form__input:focus {
+    outline: 2px solid #457b9d;
+    border-color: #457b9d;
+}
+
+/* Подвал */
+
+.footer {
+    background-color: #1d3557;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer__text {
+    font-size: 14px;
+}
+
+/* Планшеты: от 600px */
+
+@media (min-width: 600px) {
+    .services__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Компьютеры: от 1000px */
+
+@media (min-width: 1000px) {
+    .services__grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* Маленькие экраны */
+
+@media (max-width: 480px) {
+    .header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .header__nav {
+        gap: 15px;
+    }
+
+    .hero__title {
+        font-size: 28px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+}

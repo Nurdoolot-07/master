@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Мастер</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ТЗ — в index.html, шаги 1, 2 и 5 -->
+    <header class="header">
+        <a href="index.html" class="header__logo">Мастер</a>
+
+        <nav class="header__nav">
+            <a href="index.html" class="header__link">Главная</a>
+            <a href="services.html" class="header__link">Услуги</a>
+            <a href="contacts.html" class="header__link">Контакты</a>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="contacts">
+
+            <h1 class="contacts__title">Свяжитесь с нами</h1>
+
+            <p class="contacts__text">
+                Заполните форму, и мы свяжемся с вами
+                для уточнения деталей ремонта.
+            </p>
+
+            <form class="contact-form" action="#" method="get">
+
+                <div class="contact-form__group">
+                    <label class="contact-form__label" for="name">
+                        Ваше имя
+                    </label>
+
+                    <input
+                        class="contact-form__input"
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Введите ваше имя"
+                        required
+                    >
+                </div>
+
+                <div class="contact-form__group">
+                    <label class="contact-form__label" for="phone">
+                        Ваш телефон
+                    </label>
+
+                    <input
+                        class="contact-form__input"
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="+996 555 123 456"
+                        required
+                    >
+                </div>
+
+                <div class="contact-form__group">
+                    <label class="contact-form__label" for="repair">
+                        Что чиним?
+                    </label>
+
+                    <select
+                        class="contact-form__input"
+                        id="repair"
+                        name="repair"
+                    >
+                        <option value="screen">Экран</option>
+                        <option value="battery">Аккумулятор</option>
+                        <option value="charging">Разъём зарядки</option>
+                        <option value="speaker">Динамик</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="button">
+                    Отправить заявку
+                </button>
+
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p class="footer__text">
+            © 2026 Сервисный центр «Мастер». Все права защищены.
+        </p>
+    </footer>
+</body>
+</html>
